@@ -3,7 +3,7 @@ import cors from "cors";
 import { horses } from "./horses.js";
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 app.use(cors());
 app.use(express.static("public"));
@@ -43,5 +43,5 @@ app.use((req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Horse API running at https://localhost:${PORT}`);
+  console.log(`Horse API running at https://localhost:${PORT}`);
 });
