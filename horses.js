@@ -7,7 +7,7 @@ export const horses = [
     heightHands: 16.1,
     age: 7,
     temperament: "Energetic",
-    image: "https://moses77-boop.github.io/horse-api/Mister-mm-horse.jpg",
+    image: "http://localhost:3000/images/Mister-mm-horse.jpg",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ export const horses = [
     heightHands: 9.2,
     age: 12,
     temperament: "Cheeky",
-    image: "https://moses77-boop.github.io/horse-api/shetland.jpeg",
+    image: "http://localhost:3000/images/shetland.jpeg",
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ export const horses = [
     heightHands: 14.3,
     age: 9,
     temperament: "Spirited",
-    image: "https://moses77-boop.github.io/horse-api/arabian-horse.jpg",
+    image: "http://localhost:3000/images/arabian-horse.jpg",
   },
   {
     id: 4,
@@ -37,7 +37,7 @@ export const horses = [
     heightHands: 17,
     age: 9.5,
     temperament: "Gentle",
-    image: "https://moses77-boop.github.io/horse-api/shire.jpg",
+    image: "http://localhost:3000/images/shire.jpg",
   },
   {
     id: 5,
@@ -47,6 +47,6 @@ export const horses = [
     heightHands: 14.1,
     age: 15,
     temperament: "Calm",
-    image: "https://moses77-boop.github.io/horse-api/welsh-cob.jpg",
+    image: "http://localhost:3000/images/welsh-cob.jpg",
   },
 ];
